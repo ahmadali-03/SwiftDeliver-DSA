@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.swiftdeliver.controller.UserHistoryController"
+            style="-fx-background-color: linear-gradient(to bottom right, #fefefe, #e0f2fe); -fx-padding: 15;">
+
+    <!-- TOP -->
+    <top>
+        <Label text="My Order History"
+               BorderPane.alignment="CENTER"
+               style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #1e293b;">
+            <BorderPane.margin>
+                <Insets top="15" bottom="15"/>
+            </BorderPane.margin>
+        </Label>
+    </top>
+
+    <!-- CENTER -->
+    <center>
+        <VBox spacing="12" style="-fx-padding: 10;">
+            <TableView fx:id="historyTable" prefWidth="650" style="-fx-background-radius: 12; -fx-border-radius: 12; -fx-border-color: #cbd5e1; -fx-font-size: 13;">
+                <effect>
+                    <DropShadow radius="8" offsetY="4" color="#00000014"/>
+                </effect>
+
+                <columns>
+                    <TableColumn fx:id="fromCol" text="From" prefWidth="150"/>
+                    <TableColumn fx:id="toCol" text="To" prefWidth="150"/>
+                    <TableColumn fx:id="urgentCol" text="Urgent" prefWidth="100"/>
+                    <TableColumn fx:id="statusCol" text="Status" prefWidth="100"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+
+</BorderPane>

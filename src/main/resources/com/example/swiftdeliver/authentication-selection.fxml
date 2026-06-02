@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.swiftdeliver.controller.AuthenticationSelection"
+            style="-fx-background-color: linear-gradient(to bottom right, #dbeafe, #e0f2fe);">
+
+   <children>
+
+      <!-- Main VBox centered in the screen -->
+      <VBox alignment="CENTER" spacing="20"
+            AnchorPane.topAnchor="0.0"
+            AnchorPane.bottomAnchor="0.0"
+            AnchorPane.leftAnchor="0.0"
+            AnchorPane.rightAnchor="0.0"
+            style="-fx-background-color: white; -fx-padding: 30; -fx-background-radius: 15; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 15, 0.3, 0, 5);">
+
+         <!-- Title -->
+         <Label text="Welcome to SwiftDeliver"
+                style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #1e3a8a;" />
+
+         <!-- Subtitle -->
+         <Label text="All your orders at your gate"
+                style="-fx-font-size: 14px; -fx-text-fill: #475569;" />
+
+         <!-- Buttons -->
+         <HBox alignment="CENTER" spacing="30">
+            <Button text="SIGN UP" prefWidth="120" prefHeight="45"
+                    onAction="#switchToUserSignup"
+                    style="-fx-background-color: #2563eb; -fx-text-fill: white; -fx-font-size: 14; -fx-font-weight: bold; -fx-background-radius: 12;" />
+
+            <Button text="LOGIN" prefWidth="120" prefHeight="45"
+                    onAction="#switchToUserLogin"
+                    style="-fx-background-color: #1e40af; -fx-text-fill: white; -fx-font-size: 14; -fx-font-weight: bold; -fx-background-radius: 12;" />
+         </HBox>
+
+      </VBox>
+
+      <!-- Back Button -->
+      <Button text="Back..." onAction="#goBack"
+              AnchorPane.bottomAnchor="15" AnchorPane.rightAnchor="15"
+              style="-fx-background-color: transparent; -fx-text-fill: #334155; -fx-font-size: 13; -fx-font-weight: bold;" />
+
+   </children>
+</AnchorPane>

@@ -1,0 +1,197 @@
+/* dark-theme.css */
+
+/* Root pane background (dark slate) */
+#rootPane {
+    -fx-background-color: #111827;
+    -fx-font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* Glass card – dark semi‑transparent */
+.glass-card {
+    -fx-background-color: rgba(31, 41, 55, 0.92);
+    -fx-background-radius: 24;
+    -fx-padding: 36;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.6), 20, 0.3, 0, 8);
+}
+
+/* App title */
+.app-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #E5E7EB;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 2, 0, 0, 1);
+}
+
+/* Tagline */
+.tagline {
+    -fx-font-size: 13px;
+    -fx-text-fill: #9CA3AF;
+}
+
+/* Divider */
+.divider {
+    -fx-background-color: #374151;
+}
+
+/* USER button – electric blue */
+.user-button {
+    -fx-background-radius: 12;
+    -fx-background-color: #3B82F6;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(59,130,246,0.3), 6, 0, 0, 2);
+}
+.user-button:hover {
+    -fx-background-color: #2563eb;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+    -fx-effect: dropshadow(gaussian, rgba(59,130,246,0.5), 10, 0, 0, 4);
+}
+
+/* ADMIN button – slate gray with subtle blue border */
+.admin-button {
+    -fx-background-radius: 12;
+    -fx-background-color: #1F2937;
+    -fx-text-fill: #E5E7EB;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-border-color: #3B82F6;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 12;
+    -fx-background-insets: 0;
+}
+.admin-button:hover {
+    -fx-background-color: #374151;
+    -fx-border-color: #60a5fa;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+/* Helper text */
+.helper-text {
+    -fx-font-size: 11px;
+    -fx-text-fill: #6B7280;
+}
+
+/* Exit button */
+.exit-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #9CA3AF;
+    -fx-font-size: 12px;
+    -fx-underline: true;
+    -fx-cursor: hand;
+}
+.exit-button:hover {
+    -fx-text-fill: #f87171;
+}
+
+
+/* Input field styling */
+.input-field {
+    -fx-background-color: #1F2937;
+    -fx-background-radius: 12;
+    -fx-padding: 10 12;
+    -fx-text-fill: #E5E7EB;
+    -fx-prompt-text-fill: #6B7280;
+    -fx-border-color: #374151;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+}
+.input-field:focused {
+    -fx-border-color: #3B82F6;
+    -fx-background-color: #111827;
+    -fx-effect: dropshadow(gaussian, rgba(59,130,246,0.2), 6, 0, 0, 0);
+}
+
+/* Input labels */
+.input-label {
+    -fx-text-fill: #E5E7EB;
+    -fx-font-size: 13px;
+    -fx-font-weight: 500;
+}
+
+/* Optional: Adjust the admin-button style to have solid fill for back button */
+.admin-button {
+    -fx-background-radius: 12;
+    -fx-background-color: #1F2937;
+    -fx-text-fill: #E5E7EB;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-border-color: #3B82F6;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 12;
+}
+.admin-button:hover {
+    -fx-background-color: #374151;
+    -fx-border-color: #60a5fa;
+}
+
+/* Top Bar */
+.top-bar {
+    -fx-background-color: #1F2937;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 8, 0, 0, 2);
+}
+
+.top-bar-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #E5E7EB;
+}
+
+.top-bar-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #9CA3AF;
+}
+
+/* Sidebar */
+.sidebar {
+    -fx-background-color: #0F172A;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 10, 0, 2, 0);
+}
+
+.sidebar-header {
+    -fx-text-fill: #9CA3AF;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 8 0;
+}
+
+.sidebar-button {
+    -fx-background-radius: 12;
+    -fx-background-color: transparent;
+    -fx-text-fill: #E5E7EB;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8 12;
+}
+.sidebar-button:hover {
+    -fx-background-color: #3B82F6;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(59,130,246,0.4), 6, 0, 0, 0);
+}
+
+.sidebar-button-logout {
+    -fx-background-radius: 12;
+    -fx-background-color: #DC2626;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+.sidebar-button-logout:hover {
+    -fx-background-color: #EF4444;
+    -fx-effect: dropshadow(gaussian, rgba(239,68,68,0.4), 6, 0, 0, 0);
+}
+
+/* Main Content Area */
+.content-area {
+    -fx-background-color: #1F2937;
+    -fx-background-radius: 18;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 12, 0, 0, 4);
+}
+

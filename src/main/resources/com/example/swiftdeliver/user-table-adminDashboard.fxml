@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="450" prefWidth="750"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.swiftdeliver.controller.userTableAdminDashboardController"
+            style="-fx-background-color: linear-gradient(to bottom right, #f0f4ff, #e0f2fe); -fx-padding: 20;">
+
+    <children>
+        <TableView fx:id="userTable"
+                   AnchorPane.topAnchor="10"
+                   AnchorPane.bottomAnchor="10"
+                   AnchorPane.leftAnchor="10"
+                   AnchorPane.rightAnchor="10"
+                   style="-fx-background-radius: 18; -fx-border-radius: 18; -fx-font-size: 14; -fx-border-color: #cbd5e1; -fx-border-width: 1; -fx-selection-bar: #3b82f6; -fx-selection-bar-text: white;">
+
+            <effect>
+                <DropShadow radius="12" offsetY="4" color="#0000001a" />
+            </effect>
+
+            <columns>
+                <TableColumn fx:id="colFirstName" text="First Name" prefWidth="120" />
+                <TableColumn fx:id="colLastName" text="Last Name" prefWidth="120" />
+                <TableColumn fx:id="colUsername" text="Username" prefWidth="140" />
+                <TableColumn fx:id="colPhoneNo" text="Phone #" prefWidth="120" />
+                <TableColumn fx:id="colCity" text="City" prefWidth="140" />
+                <TableColumn fx:id="colCountry" text="Country" prefWidth="140" />
+            </columns>
+        </TableView>
+    </children>
+</AnchorPane>

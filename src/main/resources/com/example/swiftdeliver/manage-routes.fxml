@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="450" prefWidth="700" style="-fx-background-color: linear-gradient(to bottom right, #eef2ff, #f8fafc); -fx-padding: 20;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.swiftdeliver.controller.ManageRoutesController">
+
+    <VBox alignment="CENTER" spacing="20" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0">
+
+        <!-- Title: Add Node -->
+        <Label style="-fx-font-size: 20; -fx-font-weight: bold; -fx-text-fill: #0f172a;" text="Add a New Node" />
+
+        <!-- Add Node Section -->
+        <HBox alignment="CENTER" spacing="12">
+            <TextField fx:id="txtNodeName" promptText="Enter node name" style="-fx-background-radius: 12; -fx-padding: 8;" />
+            <Button onAction="#addNode" prefHeight="36" style="-fx-background-radius: 12; -fx-background-color: #3b82f6; -fx-text-fill: white; -fx-font-weight: bold;" text="Add Node" />
+        </HBox>
+
+        <!-- Title: Add Edge -->
+        <Label style="-fx-font-size: 20; -fx-font-weight: bold; -fx-text-fill: #0f172a;" text="Add a New Edge" />
+
+        <!-- Add Edge Section -->
+        <HBox alignment="CENTER" spacing="12">
+            <ComboBox fx:id="comboFromNode" promptText="From Node" style="-fx-background-radius: 12; -fx-padding: 6;" />
+            <ComboBox fx:id="comboToNode" promptText="To Node" style="-fx-background-radius: 12; -fx-padding: 6;" />
+            <TextField fx:id="txtEdgeWeight" promptText="Distance" style="-fx-background-radius: 12; -fx-padding: 8;" />
+            <Button onAction="#addEdge" prefHeight="36" style="-fx-background-radius: 12; -fx-background-color: #10b981; -fx-text-fill: white; -fx-font-weight: bold;" text="Add Edge" />
+        </HBox>
+
+        <HBox alignment="CENTER" spacing="12">
+            <ComboBox fx:id="comboDeleteNode"  promptText="Delete Node" style="-fx-background-radius: 12; -fx-padding: 6;" />
+            <Button  prefHeight="36" style="-fx-background-radius: 12; -fx-background-color: #10b981; -fx-text-fill: white; -fx-font-weight: bold;" text="Delete Node" onAction="#deleteNode"/>
+        </HBox>
+
+        <!-- Action Buttons -->
+        <HBox alignment="CENTER" spacing="16">
+            <Button fx:id="viewGraph" onAction="#viewGraph" prefHeight="36" style="-fx-background-radius: 12; -fx-background-color: #60a5fa; -fx-text-fill: white; -fx-font-weight: bold;" text="View Graph" />
+            <Button fx:id="btnResetGraph" onAction="#resetGraph" prefHeight="36" style="-fx-background-radius: 12; -fx-background-color: #ef4444; -fx-text-fill: white; -fx-font-weight: bold;" text="Reset Graph" />
+        </HBox>
+
+        <!-- Status Label -->
+        <Label fx:id="lblStatus" style="-fx-text-fill: #10b981; -fx-font-weight: bold; -fx-font-size: 14;" text="" />
+
+    </VBox>
+
+</AnchorPane>

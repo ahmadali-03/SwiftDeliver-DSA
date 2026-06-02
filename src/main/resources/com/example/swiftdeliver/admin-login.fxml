@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="420.0" prefWidth="680.0"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.swiftdeliver.controller.AdminLoginController"
+            style="-fx-background-color: linear-gradient(to bottom right, #e0e7ff, #f8fafc);">
+
+    <children>
+
+        <!-- Center Card -->
+        <VBox alignment="CENTER" spacing="16"
+              AnchorPane.topAnchor="0.0"
+              AnchorPane.bottomAnchor="0.0"
+              AnchorPane.leftAnchor="0.0"
+              AnchorPane.rightAnchor="0.0"
+              maxWidth="420"
+              style="-fx-background-color: rgba(255,255,255,0.94); -fx-padding: 36; -fx-background-radius: 18;">
+
+            <effect>
+                <DropShadow radius="18" offsetY="6" color="#00000022" />
+            </effect>
+
+            <!-- Header -->
+            <Label text="Admin Login"
+                   style="-fx-font-size: 26px; -fx-font-weight: 800; -fx-text-fill: #0f172a;" />
+
+            <Label text="Authorized personnel only"
+                   style="-fx-font-size: 12px; -fx-text-fill: #64748b;" />
+
+            <!-- Divider -->
+            <HBox prefHeight="1" maxWidth="220"
+                  style="-fx-background-color: #e5e7eb;" />
+
+            <!-- Username -->
+            <VBox spacing="6" alignment="CENTER_LEFT" maxWidth="320">
+                <Label text="Username" style="-fx-text-fill: #334155;" />
+                <TextField fx:id="adminUsernameField"
+                           promptText="Enter admin username"
+                           style="-fx-background-radius: 10; -fx-padding: 10;" />
+            </VBox>
+
+            <!-- Password -->
+            <VBox spacing="6" alignment="CENTER_LEFT" maxWidth="320">
+                <Label text="Password" style="-fx-text-fill: #334155;" />
+                <PasswordField fx:id="adminPasswordField"
+                               promptText="Enter password"
+                               style="-fx-background-radius: 10; -fx-padding: 10;" />
+            </VBox>
+
+            <!-- Buttons -->
+            <HBox spacing="14" alignment="CENTER" style="-fx-padding: 18 0 0 0;">
+
+                <Button text="Login"
+                        prefWidth="140"
+                        prefHeight="42"
+                        onAction="#adminLogin"
+                        style="-fx-background-radius: 12; -fx-background-color: linear-gradient(#1e293b, #0f172a); -fx-text-fill: white; -fx-font-size: 14; -fx-font-weight: bold;" />
+
+                <Button text="Back"
+                        prefWidth="140"
+                        prefHeight="42"
+                        onAction="#goBack"
+                        style="-fx-background-radius: 12; -fx-background-color: transparent; -fx-border-color: #cbd5f5; -fx-border-radius: 12; -fx-text-fill: #1e293b; -fx-font-size: 14;" />
+
+            </HBox>
+
+            <!-- Hint -->
+            <Label text="Use admin credentials to access dashboard"
+                   style="-fx-font-size: 11px; -fx-text-fill: #94a3b8;" />
+
+        </VBox>
+
+    </children>
+</AnchorPane>

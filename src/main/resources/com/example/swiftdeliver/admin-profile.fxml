@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.shape.Circle?>
+<AnchorPane prefHeight="450" prefWidth="650"
+            style="-fx-background-color: linear-gradient(to bottom right, #2f2f2f, #1f1f1f);"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.swiftdeliver.controller.AdminProfileController">
+
+    <children>
+        <VBox alignment="TOP_CENTER" spacing="25" AnchorPane.bottomAnchor="20" AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20" AnchorPane.topAnchor="20">
+
+            <!-- Title -->
+            <Label style="-fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #f3f4f6;"
+                   text="Admin Profile" />
+
+            <!-- Admin Image -->
+            <StackPane>
+                <ImageView fx:id="adminImage" fitWidth="100" fitHeight="100" preserveRatio="true">
+                    <clip>
+                        <Circle radius="50" centerX="50" centerY="50"/>
+                    </clip>
+                </ImageView>
+            </StackPane>
+
+            <!-- Profile Form -->
+            <GridPane hgap="20" style="-fx-padding: 25;
+                                        -fx-background-color: #3a3a3a;
+                                        -fx-background-radius: 15;
+                                        -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 16,0,0,6);"
+                      vgap="15">
+                <children>
+                    <Label text="Full Name:" GridPane.columnIndex="0" GridPane.rowIndex="0" style="-fx-text-fill: #f3f4f6;"/>
+                    <TextField fx:id="fullNameField" style="-fx-background-radius: 12; -fx-padding: 8; -fx-background-color: #4b5563; -fx-text-fill: #f3f4f6;" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                    <Label text="Username:" GridPane.columnIndex="0" GridPane.rowIndex="1" style="-fx-text-fill: #f3f4f6;"/>
+                    <TextField fx:id="usernameField" style="-fx-background-radius: 12; -fx-padding: 8; -fx-background-color: #4b5563; -fx-text-fill: #f3f4f6;" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                    <Label text="Password:" GridPane.columnIndex="0" GridPane.rowIndex="2" style="-fx-text-fill: #f3f4f6;"/>
+                    <TextField fx:id="passwordField" style="-fx-background-radius: 12; -fx-padding: 8; -fx-background-color: #4b5563; -fx-text-fill: #f3f4f6;" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                    <Label text="Phone:" GridPane.columnIndex="0" GridPane.rowIndex="3" style="-fx-text-fill: #f3f4f6;"/>
+                    <TextField fx:id="phoneField" style="-fx-background-radius: 12; -fx-padding: 8; -fx-background-color: #4b5563; -fx-text-fill: #f3f4f6;" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                </children>
+            </GridPane>
+
+            <!-- Buttons -->
+            <HBox alignment="CENTER" spacing="30">
+                <Button onAction="#saveProfile" prefWidth="160"
+                        style="-fx-background-color: #10b981; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 12; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 12,0,0,4);"
+                        text="Save Profile" />
+            </HBox>
+
+        </VBox>
+    </children>
+</AnchorPane>

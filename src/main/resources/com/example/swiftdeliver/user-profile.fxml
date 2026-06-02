@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="450" prefWidth="650" style="-fx-background-color: linear-gradient(to bottom right, #fefefe, #e0f2fe);" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.swiftdeliver.controller.UserProfileController">
+
+    <children>
+        <VBox alignment="TOP_CENTER" spacing="25" AnchorPane.bottomAnchor="20" AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20" AnchorPane.topAnchor="20">
+
+            <!-- Title -->
+            <Label style="-fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #1e3a8a;" text="User Profile" />
+
+            <!-- Profile Form -->
+            <GridPane hgap="20" style="-fx-padding: 25; -fx-background-color: white; -fx-background-radius: 15; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 12,0,0,6);" vgap="15">
+                <children>
+                    <Label text="First Name:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                    <TextField fx:id="firstNameField" style="-fx-background-radius: 10; -fx-padding: 8;" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                    <Label text="Last Name:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                    <TextField fx:id="lastNameField" style="-fx-background-radius: 10; -fx-padding: 8;" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                    <Label text="Username:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                    <TextField fx:id="usernameField" style="-fx-background-radius: 10; -fx-padding: 8;" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                    <Label text="Phone:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                    <TextField fx:id="phoneField" style="-fx-background-radius: 10; -fx-padding: 8;" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                    <Label text="Password:" GridPane.columnIndex="0" GridPane.rowIndex="4" />
+                    <TextField fx:id="passwordField" style="-fx-background-radius: 10; -fx-padding: 8;" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+
+                    <Label text="Balance:" GridPane.columnIndex="0" GridPane.rowIndex="5" />
+                    <TextField fx:id="balanceField" style="-fx-background-radius: 10; -fx-padding: 8;" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+                </children>
+                <columnConstraints>
+                    <ColumnConstraints />
+                    <ColumnConstraints />
+                </columnConstraints>
+                <rowConstraints>
+                    <RowConstraints />
+                    <RowConstraints />
+                    <RowConstraints />
+                    <RowConstraints />
+                    <RowConstraints />
+                    <RowConstraints />
+                </rowConstraints>
+            </GridPane>
+
+            <!-- Buttons -->
+            <HBox alignment="CENTER" spacing="30">
+                <Button onAction="#saveProfile" prefWidth="160" style="-fx-background-color: #10b981; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 12; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 8,0,0,3);" text="Save Profile" />
+                <Button onAction="#updateBalance" prefWidth="160" style="-fx-background-color: #3b82f6; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 12; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 8,0,0,3);" text="Update Balance" />
+            </HBox>
+
+        </VBox>
+    </children>
+</AnchorPane>

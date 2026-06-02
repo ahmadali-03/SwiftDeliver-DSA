@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Pane?>
+
+<BorderPane xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.swiftdeliver.controller.AdminViewGraphController">
+
+    <center>
+        <Pane fx:id="graphPane" prefHeight="600" prefWidth="800" />
+    </center>
+
+</BorderPane>
