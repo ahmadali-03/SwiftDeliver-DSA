@@ -1,4 +1,4 @@
-# SwiftDeliver-DSA
+# SwiftDeliver
 
 SwiftDeliver is a robust desktop courier and delivery management application built using **JavaFX**. The project simulates a real-world logistics ecosystem featuring separate workflows for customers/users (to manage profiles and place orders) and admins (to manage routing maps and simulate deliveries).
 
